@@ -1,0 +1,6 @@
+{
+  "name": "Smart Krishi - Smart Crop Advisory System",
+  "description": "AI-powered multilingual crop advisory, pest & disease diagnosis, weather action alerts, soil health guidance, and mandi market prices for small and marginal farmers (SIH25010).",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
